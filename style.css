@@ -1,0 +1,50 @@
+/* Mengatur Latar Belakang & Tata Letak */
+body {
+    background-color: transparent !important; /* Wajib: agar overlay transparan di OBS */
+    margin: 0;
+    padding: 10px;
+    overflow: hidden; /* Mencegah scrollbar muncul */
+}
+
+/* Styling setiap wadah pesan */
+.chat-message {
+    /* Desain Kotak */
+    background-color: rgba(0, 0, 0, 0.6); /* Hitam 60% Transparan */
+    color: #ffffff; /* Teks Putih */
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    
+    /* Bentuk */
+    padding: 8px 15px;
+    border-radius: 20px; /* Bentuk Pil */
+    margin-bottom: 8px;
+    
+    /* Layout */
+    display: inline-block; /* Agar kotak pesan menyesuaikan lebar konten */
+    max-width: 90%;
+    
+    /* Transisi untuk animasi */
+    opacity: 1;
+    transition: all 0.5s ease-out; /* Transisi umum */
+}
+
+/* Styling Nama Pengguna */
+.username {
+    font-weight: bold;
+    color: #00ffff; /* Warna Cyan/Biru Muda */
+    margin-right: 8px;
+}
+
+/* Styling Ikon Platform */
+.platform-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+/* Kelas Awal untuk Animasi (Dikelola oleh JavaScript) */
+.initial-state {
+    opacity: 0 !important; /* Sembunyikan sepenuhnya */
+    transform: translateY(20px); /* Geser 20px ke bawah */
+}
